@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: keptbox-server_web_1
+      APP_PORT: 8080
+      # KeptBox has its own accounts. The phone app, the sync programs, WebDAV and shared links cannot pass Umbrel's sign-in.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/keptbox/keptbox:0.10.0@sha256:181665073d4615808af79b63dc8223307914e08603eaeeee893a89b8b9ad552a
+    restart: on-failure
+    stop_grace_period: 1m
+    volumes:
+      # The container runs as the owner of this folder (1000 on Umbrel).
+      - ${APP_DATA_DIR}/data/keptbox:/data
+    environment:
+      KEPT_ASK_DISK: "false"

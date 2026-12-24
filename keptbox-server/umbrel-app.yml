@@ -1,0 +1,48 @@
+manifestVersion: 1
+id: keptbox-server
+storage:
+  dataRoot: data
+category: files
+name: KeptBox
+version: "0.10.0"
+tagline: Your files and photos, at home
+description: >-
+  Open KeptBox after the install and create the first account. It is the administrator, so do this right away. KeptBox has its own sign-in, for the web, the phone and links you share.
+
+
+  KeptBox keeps a family's files and photos on your Umbrel. Your files stay ordinary files in ordinary folders.
+
+
+  - The Android app backs up the camera and any folder you choose
+
+  - Photos by date, on a map and in albums
+
+  - Sharing between accounts, and with links that can have a password and an end date
+
+  - Trash and old versions
+
+  - WebDAV for other programs, and sync programs for Linux, Windows and macOS
+
+
+  No ads, no telemetry, no paid version.
+
+
+  Keep a second copy of your files on another disk, so your Umbrel is never the only one.
+releaseNotes: ""
+developer: KeptBox
+website: https://keptbox.github.io/keptbox/
+dependencies: []
+repo: https://github.com/keptbox/keptbox
+support: https://github.com/keptbox/keptbox/issues
+port: 8585
+icon: https://raw.githubusercontent.com/keptbox/umbrel-app-store/main/images/icon.svg
+gallery:
+  - https://raw.githubusercontent.com/keptbox/umbrel-app-store/main/images/1.webp
+  - https://raw.githubusercontent.com/keptbox/umbrel-app-store/main/images/2.webp
+  - https://raw.githubusercontent.com/keptbox/umbrel-app-store/main/images/3.webp
+  - https://raw.githubusercontent.com/keptbox/umbrel-app-store/main/images/4.webp
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: KeptBox
+submission: https://github.com/keptbox/keptbox
