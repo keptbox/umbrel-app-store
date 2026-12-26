@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: KeptBox
-version: "0.10.2"
+version: "0.10.3"
 tagline: Your files and photos, at home
 description: >-
   Open KeptBox after the install and create the first account. It is the administrator, so do this right away. KeptBox has its own sign-in, for the web, the phone and links you share.
@@ -29,10 +29,10 @@ description: >-
 
   Keep a second copy of your files on another disk, so your Umbrel is never the only one.
 releaseNotes: >-
-  Disks that can sleep while nobody uses KeptBox, songs that say how long they are, and photos taken in the app kept on your phone too. New since 0.10.0 as well: music with albums of your own, and one folder back to a day.
+  Your phone's photos go into the folders you want, by album, year, month or day, the older ones too. Long moves and copies show how far they are, deleting for good is about three times as fast, and a folder on a computer can be only backed up.
 
 
-  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.2
+  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.3
 developer: KeptBox
 website: https://keptbox.github.io/keptbox/
 dependencies: []
