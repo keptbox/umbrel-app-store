@@ -29,7 +29,7 @@ description: >-
 
   Keep a second copy of your files on another disk, so your Umbrel is never the only one.
 releaseNotes: >-
-  A security release: the phone app and the program on the computer make sure that it is really your server before they send anything. Update them together with the server.
+  Security holes are closed. Update the phone app and the program on the computer together with the server.
 
 
   Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.6
