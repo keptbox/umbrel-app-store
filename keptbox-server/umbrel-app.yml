@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: KeptBox
-version: "0.10.5"
+version: "0.10.6"
 tagline: Your files and photos, at home
 description: >-
   Open KeptBox after the install and create the first account. It is the administrator, so do this right away. KeptBox has its own sign-in, for the web, the phone and links you share.
@@ -29,10 +29,10 @@ description: >-
 
   Keep a second copy of your files on another disk, so your Umbrel is never the only one.
 releaseNotes: >-
-  Many repairs that protect your files: updating and going back are safer, and a restored backup no longer confuses the program on the computer. Photos that came from Immich go into the folders of their albums too, and you see how it will look first.
+  A security release: the phone app and the program on the computer make sure that it is really your server before they send anything. Update them together with the server.
 
 
-  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.5
+  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.6
 developer: KeptBox
 website: https://keptbox.github.io/keptbox/
 dependencies: []
