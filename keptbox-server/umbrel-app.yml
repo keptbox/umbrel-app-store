@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: KeptBox
-version: "0.10.8"
+version: "0.10.9"
 tagline: Your files and photos, at home
 description: >-
   Open KeptBox after the install and create the first account. It is the administrator, so do this right away. KeptBox has its own sign-in, for the web, the phone and links you share.
@@ -29,10 +29,10 @@ description: >-
 
   Keep a second copy of your files on another disk, so your Umbrel is never the only one.
 releaseNotes: >-
-  The vault takes whole folders, from the browser and from your computer, and files can have icons with symbols. Security holes are closed. Update the phone app and the program on your computer after the server.
+  Backups to a cloud work with Docker too: rclone is in the image. Files and backups are safer when the power or a disk goes away. Security holes are closed. Update the phone app and the program on your computer after the server.
 
 
-  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.8
+  Full notes: https://github.com/keptbox/keptbox/releases/tag/v0.10.9
 developer: KeptBox
 website: https://keptbox.github.io/keptbox/
 dependencies: []
