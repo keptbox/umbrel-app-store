@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/keptbox/keptbox:0.10.9@sha256:e2eab8368df2aafcdcd0a3e9026a26d2d6d30271e719f85c911916528ac69be6
+    image: ghcr.io/keptbox/keptbox:0.10.10@sha256:329e054955cddc8faba7c985b8ef0e241b2abb8a252ca7c2fecfcc038c6567e1
     restart: on-failure
     stop_grace_period: 1m
     volumes:
